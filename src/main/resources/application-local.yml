@@ -1,0 +1,5 @@
+spring:
+  datasource:
+    username: ledger
+    password: ledger
+    url: jdbc:postgresql://localhost:5432/ledger

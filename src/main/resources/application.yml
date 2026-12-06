@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: ledger
+  threads:
+    virtual:
+      enabled: true
+  datasource:
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    open-in-view: true
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    table: schema_history
+    locations:
+      - db/migration

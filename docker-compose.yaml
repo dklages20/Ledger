@@ -1,0 +1,19 @@
+services:
+  postgres:
+    image: postgres:18
+    volumes:
+      - "pg_data:/var/lib/postgresql/18/docker"
+      - "./local/db/:/docker-entrypoint-initdb.d:ro"
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: password
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "ledger", "-d", "ledger"]
+      interval: 2s
+      timeout: 5s
+      retries: 15
+
+volumes:
+  pg_data:

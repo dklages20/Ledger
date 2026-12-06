@@ -1,0 +1,2 @@
+CREATE USER ledger WITH PASSWORD 'ledger';
+CREATE DATABASE ledger WITH OWNER ledger;

@@ -1,0 +1,14 @@
+/*
+!/src/
+!/gradle/
+!/local/
+!/.gitignore
+!/.gitattributes
+!/build.gradle.kts
+!/gradle.properties
+!/gradlew
+!/settings.gradle.kts
+!/AGENTS.md
+!/docker-compose.yaml
+!/mise.toml
+!/README.md
